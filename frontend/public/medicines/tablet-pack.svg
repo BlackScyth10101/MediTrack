@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="boxSide" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#f8fafc"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fde047"/>
+      <stop offset="50%" stop-color="#facc15"/>
+      <stop offset="100%" stop-color="#eab308"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="14" fill="#ffffff"/>
+  <!-- Medicine Box -->
+  <rect x="78" y="24" width="196" height="118" rx="8" fill="url(#boxSide)" stroke="#cbd5e1" stroke-width="2"/>
+  <path d="M78 32 Q78 24 86 24 L266 24 Q274 24 274 32 L274 48 L78 48 Z" fill="#db2777"/>
+  <rect x="78" y="124" width="196" height="18" rx="4" fill="#1d4ed8"/>
+  <text x="94" y="41" font-family="Arial, sans-serif" font-size="13" font-weight="800" fill="#ffffff">MediTrack Rx</text>
+  <text x="94" y="78" font-family="Arial, sans-serif" font-size="22" font-weight="800" fill="#0f172a">TABLETS</text>
+  <text x="94" y="98" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">500 mg • Oral Strip</text>
+  <text x="94" y="137" font-family="Arial, sans-serif" font-size="10" font-weight="700" fill="#ffffff">QUALITY ASSURED • 1 x 10 PACK</text>
+  <!-- Golden Blister Strip -->
+  <g transform="translate(52, 126) rotate(-6)">
+    <rect x="0" y="0" width="175" height="74" rx="8" fill="url(#goldFoil)" stroke="#ca8a04" stroke-width="2"/>
+    <circle cx="24" cy="22" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="56" cy="22" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="88" cy="22" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="120" cy="22" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="152" cy="22" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="24" cy="52" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="56" cy="52" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="88" cy="52" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="120" cy="52" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+    <circle cx="152" cy="52" r="10" fill="#ffffff" stroke="#a16207" stroke-width="1.5"/>
+  </g>
+</svg>

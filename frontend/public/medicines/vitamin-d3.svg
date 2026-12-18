@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 360 240">
+  <defs>
+    <linearGradient id="d3Box" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#059669"/>
+      <stop offset="100%" stop-color="#0e7490"/>
+    </linearGradient>
+    <linearGradient id="amberCap" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fbbf24"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="360" height="240" rx="14" fill="#ffffff"/>
+  <rect x="34" y="28" width="196" height="176" rx="14" fill="url(#d3Box)" stroke="#065f46" stroke-width="2"/>
+  <rect x="48" y="44" width="168" height="68" rx="10" fill="#ffffff"/>
+  <text x="62" y="84" font-family="Arial, sans-serif" font-size="34" font-weight="900" fill="#0e7490">3D</text>
+  <text x="116" y="74" font-family="Arial, sans-serif" font-size="14" font-weight="800" fill="#059669">20000 IU</text>
+  <text x="116" y="94" font-family="Arial, sans-serif" font-size="12" font-weight="600" fill="#475569">Soft Capsule</text>
+  <text x="48" y="138" font-family="Arial, sans-serif" font-size="13" font-weight="700" fill="#ecfdf5">Cholecalciferol (Vit D3)</text>
+  <text x="48" y="158" font-family="Arial, sans-serif" font-size="11" fill="#a7f3d0">Jenphar Bangladesh Ltd.</text>
+  <rect x="48" y="172" width="112" height="20" rx="10" fill="#fde047"/>
+  <text x="58" y="186" font-family="Arial, sans-serif" font-size="10.5" font-weight="800" fill="#713f12">1 x 10 • ৳ 200.00</text>
+  <!-- Capsule Blister -->
+  <rect x="246" y="42" width="80" height="148" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="2"/>
+  <rect x="260" y="58" width="20" height="44" rx="10" fill="url(#amberCap)" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="292" y="58" width="20" height="44" rx="10" fill="url(#amberCap)" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="260" y="122" width="20" height="44" rx="10" fill="url(#amberCap)" stroke="#b45309" stroke-width="1.5"/>
+  <rect x="292" y="122" width="20" height="44" rx="10" fill="url(#amberCap)" stroke="#b45309" stroke-width="1.5"/>
+</svg>
