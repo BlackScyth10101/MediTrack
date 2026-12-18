@@ -34,7 +34,7 @@ export function AuthProvider({ children }) {
     return res.user;
   };
 
-  // Registers a new Customer, Vendor, or Admin account and signs them in imm...
+  // Registers a new Customer, Vendor, or Rider account and stores the session JWT.
   const register = async (payload) => {
     const res = await api.register(payload);
     localStorage.setItem('meditrack_token', res.token);

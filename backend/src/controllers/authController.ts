@@ -1,7 +1,7 @@
 import { Request, Response } from 'express';
 import bcrypt from 'bcryptjs';
 import { DatabaseManager, HttpError } from '../patterns/singleton/DatabaseManager';
-import { BaseUser } from '../patterns/factory/BaseUser';
+import { RoleRegistrationPayload } from '../patterns/factory/BaseUser';
 import { UserFactoryProxy } from '../patterns/proxy/UserFactoryProxy';
 import { signAuthToken } from '../middleware/authMiddleware';
 import { AuthenticatedRequest, AuthTokenPayload, UserRole } from '../types';
@@ -32,9 +32,7 @@ export async function createAccountWithFactory(
   const normalizedEmail = String(input.email).trim().toLowerCase();
   const normalizedUsername = String(input.username).trim().toLowerCase();
 
-  // Validate signup via proxy
-  const userFactoryProxy = UserFactoryProxy.forRole(input.role);
-  const factoryUser: BaseUser = userFactoryProxy.createUser({
+  const registrationPayload: RoleRegistrationPayload = {
     email: normalizedEmail,
     fullName: input.fullName,
     deliveryAddress: input.deliveryAddress,
@@ -45,7 +43,11 @@ export async function createAccountWithFactory(
     phone: input.phone,
     vehicleType: input.vehicleType,
     username: normalizedUsername,
-  });
+  };
+
+  // Validate signup via proxy before opening a DB transaction
+  const userFactoryProxy = UserFactoryProxy.forRole(input.role);
+  userFactoryProxy.createUser(registrationPayload);
 
   try {
     return await DatabaseManager.getInstance().withTransaction(async (conn) => {
@@ -70,7 +72,10 @@ export async function createAccountWithFactory(
       );
 
       const userId = Number(userInsert.insertId);
-      const { tokenRoleClaims, profileExtra } = await factoryUser.saveRoleProfile(conn, userId);
+      const {
+        user: factoryUser,
+        profile: { tokenRoleClaims, profileExtra },
+      } = await userFactoryProxy.createAndSaveProfile(conn, userId, registrationPayload);
 
       // Subscribe to updates
       await conn.execute(
