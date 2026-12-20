@@ -121,7 +121,7 @@ export class DatabaseManager {
     }
   }
 
-  // Run SQL query
+  // Run SQL-query
   public async query<T = any>(sql: string, params: any[] = []): Promise<T> {
     await this.initialize();
     return this.runSqliteQuery<T>(sql, params);
