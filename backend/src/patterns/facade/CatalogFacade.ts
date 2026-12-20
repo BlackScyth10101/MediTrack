@@ -43,7 +43,7 @@ function mapOfferRow(row: any, med?: any): OfferDTO {
   };
 }
 
-// Catalog facade
+//Catalog facade
 export class CatalogFacade {
   private readonly db = DatabaseManager.getInstance();
   private readonly sorter = new CatalogSorter(NO_SORT_STRATEGY);
